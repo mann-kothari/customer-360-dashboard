@@ -1,0 +1,41 @@
+Email_ID,Customer_ID,Subject,Summary,Sentiment
+E0001,C001,Feature Request,Requested pricing clarification.,Neutral
+E0002,C002,Support Follow-up,Requested pricing clarification.,Neutral
+E0003,C002,Pricing Query,Concerned about recurring issues.,Negative
+E0004,C003,Renewal Discussion,Concerned about recurring issues.,Negative
+E0005,C003,Pricing Query,Concerned about recurring issues.,Negative
+E0006,C003,Feature Request,Considering competitors.,Negative
+E0007,C004,Product Feedback,Customer appreciated quick support.,Positive
+E0008,C004,Pricing Query,Considering competitors.,Negative
+E0009,C005,Product Feedback,Considering competitors.,Negative
+E0010,C005,Product Feedback,Requested pricing clarification.,Neutral
+E0011,C006,Support Follow-up,Waiting for internal approval.,Neutral
+E0012,C006,Renewal Discussion,Requested pricing clarification.,Neutral
+E0013,C006,Pricing Query,Unhappy with response time.,Negative
+E0014,C007,Feature Request,Renewal discussion progressing well.,Positive
+E0015,C008,Product Feedback,Requested pricing clarification.,Neutral
+E0016,C008,Product Feedback,Waiting for internal approval.,Neutral
+E0017,C008,Renewal Discussion,Waiting for internal approval.,Neutral
+E0018,C009,Feature Request,Happy with product adoption.,Positive
+E0019,C010,Contract Update,Renewal discussion progressing well.,Positive
+E0020,C010,Support Follow-up,Considering competitors.,Negative
+E0021,C010,Pricing Query,Customer appreciated quick support.,Positive
+E0022,C011,Feature Request,Renewal discussion progressing well.,Positive
+E0023,C011,Product Feedback,Considering competitors.,Negative
+E0024,C012,Support Follow-up,Waiting for internal approval.,Neutral
+E0025,C013,Feature Request,Considering competitors.,Negative
+E0026,C013,Support Follow-up,Customer appreciated quick support.,Positive
+E0027,C013,Product Feedback,Customer appreciated quick support.,Positive
+E0028,C014,Product Feedback,Waiting for internal approval.,Neutral
+E0029,C014,Feature Request,Renewal discussion progressing well.,Positive
+E0030,C015,Renewal Discussion,Renewal discussion progressing well.,Positive
+E0031,C015,Feature Request,Requested pricing clarification.,Neutral
+E0032,C015,Pricing Query,Asked about roadmap.,Neutral
+E0033,C016,Product Feedback,Customer appreciated quick support.,Positive
+E0034,C017,Pricing Query,Asked about roadmap.,Neutral
+E0035,C018,Product Feedback,Asked about roadmap.,Neutral
+E0036,C019,Contract Update,Waiting for internal approval.,Neutral
+E0037,C019,Renewal Discussion,Requested pricing clarification.,Neutral
+E0038,C019,Contract Update,Requested pricing clarification.,Neutral
+E0039,C020,Contract Update,Customer appreciated quick support.,Positive
+E0040,C020,Product Feedback,Asked about roadmap.,Neutral

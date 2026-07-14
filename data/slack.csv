@@ -1,0 +1,28 @@
+Note_ID,Customer_ID,Team,Internal_Note,Date
+N0001,C001,Partnerships,Customer praised onboarding experience.,2026-06-27
+N0002,C001,Sales,Waiting for legal approval.,2026-06-15
+N0003,C002,Growth,Customer requested executive meeting.,2026-06-21
+N0004,C003,Sales,Customer praised onboarding experience.,2026-06-14
+N0005,C003,Customer Success,Renewal at risk due to low product usage.,2026-06-30
+N0006,C004,Growth,Customer praised onboarding experience.,2026-07-03
+N0007,C005,Growth,Customer praised onboarding experience.,2026-07-04
+N0008,C006,Growth,Waiting for legal approval.,2026-06-21
+N0009,C006,Growth,Customer praised onboarding experience.,2026-07-09
+N0010,C007,Partnerships,Escalation required for unresolved issue.,2026-07-01
+N0011,C008,Growth,Waiting for legal approval.,2026-06-26
+N0012,C009,Growth,Renewal at risk due to low product usage.,2026-07-07
+N0013,C010,Growth,Waiting for legal approval.,2026-06-29
+N0014,C010,Partnerships,Escalation required for unresolved issue.,2026-07-07
+N0015,C011,Customer Success,Escalation required for unresolved issue.,2026-07-11
+N0016,C011,Growth,Customer praised onboarding experience.,2026-06-22
+N0017,C012,Sales,Expansion discussion scheduled next week.,2026-06-19
+N0018,C012,Customer Success,Escalation required for unresolved issue.,2026-07-04
+N0019,C013,Customer Success,Upsell opportunity identified.,2026-07-13
+N0020,C014,Customer Success,Waiting for legal approval.,2026-06-24
+N0021,C015,Partnerships,Waiting for legal approval.,2026-06-15
+N0022,C016,Partnerships,Waiting for legal approval.,2026-07-01
+N0023,C017,Customer Success,Escalation required for unresolved issue.,2026-06-21
+N0024,C018,Sales,Expansion discussion scheduled next week.,2026-06-30
+N0025,C019,Customer Success,Expansion discussion scheduled next week.,2026-06-21
+N0026,C020,Sales,Customer praised onboarding experience.,2026-07-06
+N0027,C020,Sales,Waiting for legal approval.,2026-07-09

@@ -1,0 +1,21 @@
+Customer_ID,Company_Name,Industry,Plan,MRR,Account_Owner,Renewal_Date,Account_Status
+C001,"Hawkins, Wallace and Moore",Retail,Starter,5006,David Kim,2026-09-24,Active
+C002,Gardner-Stewart,Retail,Starter,7412,Sarah Lee,2026-08-05,Active
+C003,"Jackson, Koch and Key",FinTech,Growth,8779,Sophia Patel,2026-08-04,Active
+C004,"Gilbert, Caldwell and Simon",Logistics,Growth,7859,Sophia Patel,2026-10-08,Active
+C005,Klein-Tate,Healthcare,Enterprise,6074,Emma Wilson,2026-09-06,Active
+C006,Smith-Bates,Education,Starter,2019,James Carter,2026-08-22,Active
+C007,Butler LLC,Education,Business,1211,Michael Brown,2026-11-23,Active
+C008,Gomez-Simmons,Logistics,Starter,9544,Emma Wilson,2027-01-05,Active
+C009,Jones-Mccullough,FinTech,Starter,1250,Michael Brown,2026-09-25,Active
+C010,"Sims, Gray and Griffin",Retail,Growth,2154,James Carter,2026-10-08,At Risk
+C011,Santana-Cole,Education,Growth,6565,Emma Wilson,2026-09-20,Active
+C012,"Liu, Hunter and Rowland",Retail,Growth,9251,Michael Brown,2026-09-29,Active
+C013,Barron Inc,E-commerce,Enterprise,4922,Michael Brown,2026-12-18,Active
+C014,Mccarty Inc,Education,Starter,4252,Sarah Lee,2026-10-17,At Risk
+C015,Horn-Cortez,Manufacturing,Starter,3956,Sophia Patel,2026-10-17,Active
+C016,Gill-Crawford,E-commerce,Enterprise,8017,David Kim,2026-10-04,Active
+C017,"Munoz, Anderson and Cook",FinTech,Business,7519,Sophia Patel,2026-11-08,Active
+C018,"Terry, Gordon and Richmond",FinTech,Growth,8848,James Carter,2026-08-21,Active
+C019,Garza LLC,Retail,Growth,3121,Michael Brown,2026-11-14,Active
+C020,"Vargas, Baker and Marshall",Logistics,Enterprise,8168,Sophia Patel,2026-10-01,Active

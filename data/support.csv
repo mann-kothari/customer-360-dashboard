@@ -1,0 +1,54 @@
+Ticket_ID,Customer_ID,Issue_Category,Priority,Status,Created_Date
+T0001,C001,Integration Issue,High,In Progress,2026-04-22
+T0002,C002,Payment Failure,Medium,In Progress,2026-06-23
+T0003,C002,Login Issue,Low,Closed,2026-06-10
+T0004,C002,Billing Query,Low,Closed,2026-06-30
+T0005,C003,Performance Issue,High,Closed,2026-04-27
+T0006,C003,API Error,Low,In Progress,2026-06-23
+T0007,C003,Billing Query,High,Open,2026-04-28
+T0008,C004,Login Issue,Low,Open,2026-05-28
+T0009,C004,Performance Issue,Medium,Open,2026-07-06
+T0010,C004,API Error,High,Open,2026-07-03
+T0011,C005,Performance Issue,Low,Closed,2026-06-27
+T0012,C005,API Error,High,In Progress,2026-05-04
+T0013,C005,API Error,Medium,Closed,2026-04-27
+T0014,C005,Login Issue,Low,Closed,2026-04-16
+T0015,C006,Integration Issue,Medium,In Progress,2026-04-19
+T0016,C006,Integration Issue,Medium,In Progress,2026-05-08
+T0017,C007,Payment Failure,Low,Open,2026-07-05
+T0018,C007,Feature Request,Low,Closed,2026-05-04
+T0019,C007,API Error,High,Open,2026-07-13
+T0020,C007,Payment Failure,High,Closed,2026-07-06
+T0021,C008,Payment Failure,Low,In Progress,2026-07-04
+T0022,C008,Billing Query,Low,In Progress,2026-04-19
+T0023,C009,API Error,High,Open,2026-05-01
+T0024,C009,Billing Query,Medium,Open,2026-05-14
+T0025,C009,Performance Issue,Medium,Open,2026-07-01
+T0026,C009,Payment Failure,High,In Progress,2026-05-29
+T0027,C010,Login Issue,Medium,Closed,2026-07-07
+T0028,C010,Integration Issue,High,Closed,2026-07-01
+T0029,C010,Payment Failure,Medium,Closed,2026-05-31
+T0030,C010,Performance Issue,Low,Open,2026-06-19
+T0031,C011,Billing Query,Medium,Open,2026-05-20
+T0032,C011,API Error,Medium,In Progress,2026-06-12
+T0033,C012,Login Issue,High,Open,2026-07-07
+T0034,C013,Payment Failure,Low,Open,2026-05-22
+T0035,C014,Login Issue,Low,In Progress,2026-07-06
+T0036,C014,API Error,Medium,Open,2026-05-25
+T0037,C014,Feature Request,Medium,In Progress,2026-05-20
+T0038,C014,Integration Issue,High,Closed,2026-04-20
+T0039,C015,API Error,Low,In Progress,2026-06-16
+T0040,C015,Payment Failure,High,Closed,2026-05-05
+T0041,C015,Payment Failure,High,In Progress,2026-07-06
+T0042,C015,Payment Failure,High,In Progress,2026-05-10
+T0043,C016,Payment Failure,High,Open,2026-06-20
+T0044,C016,Payment Failure,High,Open,2026-04-18
+T0045,C017,Login Issue,Low,Closed,2026-06-12
+T0046,C017,Billing Query,High,Open,2026-04-25
+T0047,C018,Login Issue,High,Closed,2026-05-02
+T0048,C019,Feature Request,Low,Closed,2026-06-03
+T0049,C019,API Error,Medium,In Progress,2026-06-27
+T0050,C019,Integration Issue,High,In Progress,2026-05-16
+T0051,C020,Performance Issue,Low,Open,2026-05-16
+T0052,C020,Billing Query,High,Open,2026-07-04
+T0053,C020,Billing Query,Low,Closed,2026-06-10
