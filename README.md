@@ -28,3 +28,5 @@ A Customer Intelligence Dashboard developed for the Volopay Growth Squad Assessm
 - Emails
 - Slack
 - Product Usage
+## Link
+- https://customer-360-dashboard.streamlit.app/
